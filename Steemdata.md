@@ -63,7 +63,8 @@ https://steemdata.com
     "vote",
     "withdraw_vesting",
     "witness_update"
-}```
+}
+```
 
 `db.getCollection('Accounts').find({"name" : "marcelmaatkamp"})`
 ```{
