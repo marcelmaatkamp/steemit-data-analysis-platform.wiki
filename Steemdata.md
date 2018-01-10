@@ -69,7 +69,8 @@ https://steemdata.com
 # Account
 
 `db.getCollection('Accounts').find({"name" : "marcelmaatkamp"})`
-```{
+```
+{
     "_id" : ObjectId("591c21db0f44d6e209b2f0cb"),
     "id" : 9133,
     "name" : "a-1",
@@ -302,4 +303,162 @@ https://steemdata.com
     },
     "account" : "a-1",
     "updatedAt" : ISODate("2017-12-18T03:12:35.863Z")
-}```
+}
+```
+
+## Comments
+
+`db.getCollection('Comments').find({})`
+```
+{
+    "_id" : ObjectId("591c30af0f44d6e209e02107"),
+    "patched" : false,
+    "category" : "meta",
+    "root_identifier" : "@steemit/firstpost",
+    "identifier" : "@admin/firstpost",
+    "id" : 1,
+    "author" : "admin",
+    "permlink" : "firstpost",
+    "parent_author" : "steemit",
+    "parent_permlink" : "firstpost",
+    "title" : "",
+    "body" : "First Reply! Let's get this **party** started",
+    "json_metadata" : {},
+    "last_update" : ISODate("2016-03-30T19:52:30.000Z"),
+    "created" : ISODate("2016-03-30T19:52:30.000Z"),
+    "active" : ISODate("2017-11-07T16:43:48.000Z"),
+    "last_payout" : ISODate("2016-08-24T19:59:42.000Z"),
+    "depth" : 1,
+    "children" : 4,
+    "net_rshares" : NumberLong(-226592300084),
+    "abs_rshares" : 0,
+    "vote_rshares" : 0,
+    "children_abs_rshares" : 0,
+    "cashout_time" : ISODate("1969-12-31T23:59:59.000Z"),
+    "max_cashout_time" : ISODate("1969-12-31T23:59:59.000Z"),
+    "total_vote_weight" : 0,
+    "reward_weight" : 10000,
+    "total_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "curator_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "author_rewards" : 0,
+    "net_votes" : 8,
+    "root_comment" : 0,
+    "max_accepted_payout" : {
+        "amount" : 1000000.0,
+        "asset" : "SBD"
+    },
+    "percent_steem_dollars" : 10000,
+    "allow_replies" : true,
+    "allow_votes" : true,
+    "allow_curation_rewards" : true,
+    "beneficiaries" : [],
+    "url" : "/meta/@steemit/firstpost#@admin/firstpost",
+    "root_title" : "Welcome to Steem!",
+    "pending_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "total_pending_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "STEEM"
+    },
+    "active_votes" : [ 
+        {
+            "voter" : "dantheman",
+            "weight" : 0,
+            "rshares" : -375241,
+            "percent" : -100,
+            "reputation" : "243825402725089",
+            "time" : "2016-04-08T20:09:33"
+        }, 
+        {
+            "voter" : "steemit46",
+            "weight" : "5100000000",
+            "rshares" : 5100,
+            "percent" : 10000,
+            "reputation" : 0,
+            "time" : "2016-03-30T20:21:45"
+        }, 
+        {
+            "voter" : "roadscape",
+            "weight" : NumberLong(2507175368),
+            "rshares" : 81125,
+            "percent" : 10000,
+            "reputation" : "14027037892333",
+            "time" : "2016-04-12T04:45:27"
+        }, 
+        {
+            "voter" : "gekko",
+            "weight" : 0,
+            "rshares" : 425903066,
+            "percent" : 10000,
+            "reputation" : "1185517433922",
+            "time" : "2016-07-21T22:39:51"
+        }, 
+        {
+            "voter" : "acidyo",
+            "weight" : 376,
+            "rshares" : 431616594,
+            "percent" : 10000,
+            "reputation" : "235303497326384",
+            "time" : "2016-05-24T00:46:54"
+        }, 
+        {
+            "voter" : "patrick-g",
+            "weight" : 0,
+            "rshares" : 742566481,
+            "percent" : 10000,
+            "reputation" : "1013326481658",
+            "time" : "2016-07-22T19:57:15"
+        }, 
+        {
+            "voter" : "business",
+            "weight" : 0,
+            "rshares" : "58854897335",
+            "percent" : 10000,
+            "reputation" : "9984415947900",
+            "time" : "2016-07-13T08:39:18"
+        }, 
+        {
+            "voter" : "kingtylervvs",
+            "weight" : 0,
+            "rshares" : 108855472,
+            "percent" : 10000,
+            "reputation" : "353432699790",
+            "time" : "2016-07-17T19:37:48"
+        }, 
+        {
+            "voter" : "kewpiedoll",
+            "weight" : 0,
+            "rshares" : 244129227,
+            "percent" : 10000,
+            "reputation" : "1258492769141",
+            "time" : "2016-07-21T05:28:45"
+        }, 
+        {
+            "voter" : "naturalista",
+            "weight" : 0,
+            "rshares" : 1615731741,
+            "percent" : 10000,
+            "reputation" : NumberLong(-5799998019082),
+            "time" : "2016-08-01T02:17:39"
+        }
+    ],
+    "replies" : [],
+    "author_reputation" : 975371654,
+    "promoted" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "body_length" : 0,
+    "reblogged_by" : [],
+    "tags" : [],
+    "community" : ""
+}
+```
