@@ -520,3 +520,122 @@ https://steemdata.com
     "witness_update"
 ]
 ```
+
+## Posts
+
+`db.getCollection('Posts').find({})`
+```
+
+    "_id" : ObjectId("591c479e0f44d6e209f1e730"),
+    "id" : 61,
+    "percent_steem_dollars" : 10000,
+    "parent_permlink" : "n/a",
+    "patched" : false,
+    "body" : "n/a",
+    "net_rshares" : 0,
+    "last_payout" : ISODate("2016-08-26T03:00:03.000Z"),
+    "depth" : 0,
+    "category" : "n/a",
+    "cashout_time" : ISODate("1969-12-31T23:59:59.000Z"),
+    "max_cashout_time" : ISODate("1969-12-31T23:59:59.000Z"),
+    "root_title" : "n/a",
+    "permlink" : "1314",
+    "reblogged_by" : [],
+    "allow_replies" : true,
+    "max_accepted_payout" : {
+        "amount" : 1000000.0,
+        "asset" : "SBD"
+    },
+    "net_votes" : 1,
+    "root_identifier" : "",
+    "identifier" : "@bue-witness/1314",
+    "author" : "bue-witness",
+    "reward_weight" : 10000,
+    "root_comment" : 61,
+    "children_abs_rshares" : 0,
+    "parent_author" : "",
+    "community" : "",
+    "beneficiaries" : [],
+    "abs_rshares" : 0,
+    "body_length" : 0,
+    "promoted" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "tags" : [ 
+        "n/a"
+    ],
+    "vote_rshares" : 0,
+    "total_vote_weight" : 0,
+    "title" : "n/a",
+    "replies" : [],
+    "last_update" : ISODate("2016-04-10T20:05:54.000Z"),
+    "author_reputation" : "4712949449",
+    "curator_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "json_metadata" : {},
+    "active" : ISODate("2016-04-10T20:05:54.000Z"),
+    "children" : 0,
+    "allow_curation_rewards" : true,
+    "url" : "/n/a/@bue-witness/1314",
+    "author_rewards" : 0,
+    "pending_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "created" : ISODate("2016-04-10T20:05:54.000Z"),
+    "total_pending_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "STEEM"
+    },
+    "allow_votes" : true,
+    "total_payout_value" : {
+        "amount" : 0.0,
+        "asset" : "SBD"
+    },
+    "active_votes" : [ 
+        {
+            "rshares" : 0,
+            "time" : "2017-01-11T18:19:45",
+            "reputation" : "5426532254766",
+            "weight" : 0,
+            "percent" : 10000,
+            "voter" : "tskeene"
+        }, 
+        {
+            "rshares" : 63324756,
+            "time" : "2016-08-14T13:09:15",
+            "reputation" : "104621697539",
+            "weight" : 0,
+            "percent" : 10000,
+            "voter" : "llawen"
+        }, 
+        {
+            "rshares" : 0,
+            "time" : "2017-07-06T22:31:15",
+            "reputation" : "167554428618",
+            "weight" : 0,
+            "percent" : 43,
+            "voter" : "duckmast3r"
+        }
+    ]
+}
+```
+
+## PriceHistory 
+`db.getCollection('PriceHistory').find({})`
+```
+{
+    "_id" : ObjectId("591c24442fc3d60001cb16f0"),
+    "sbd_btc" : 0.00091572,
+    "timestamp" : ISODate("2017-05-17T10:21:55.026Z"),
+    "sbd_usd_implied" : 1.668289,
+    "steem_sbd_implied" : 0.473241,
+    "steem_usd_implied" : 0.789503,
+    "steem_btc" : 0.00043336,
+    "btc_usd" : 1821.82787251
+}
+```
+## 
