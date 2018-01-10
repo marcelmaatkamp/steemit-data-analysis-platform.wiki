@@ -65,7 +65,7 @@ https://steemdata.com
     "witness_update"
 }```
 
-``db.getCollection('Accounts').find({"name" : "marcelmaatkamp"})``
+`db.getCollection('Accounts').find({"name" : "marcelmaatkamp"})`
 ```{
     "_id" : ObjectId("591c21db0f44d6e209b2f0cb"),
     "id" : 9133,
