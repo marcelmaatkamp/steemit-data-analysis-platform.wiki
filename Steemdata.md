@@ -521,6 +521,55 @@ https://steemdata.com
 ]
 ```
 
+### Operations.type = 'account_create
+### Operations.type = 'account_create_with_delegation
+### Operations.type = 'account_update
+### Operations.type = 'account_witness_proxy
+### Operations.type = 'account_witness_vote
+### Operations.type = 'author_reward'
+### Operations.type = 'cancel_transfer_from_savings'
+### Operations.type = 'change_recovery_account'
+### Operations.type = 'claim_reward_balance'
+### Operations.type = 'comment'
+### Operations.type = 'comment_benefactor_reward'
+### Operations.type = 'comment_options'
+### Operations.type = 'convert'
+### Operations.type = 'curation_reward'
+### Operations.type = 'custom'
+### Operations.type = 'custom_json'
+### Operations.type = 'decline_voting_rights'
+### Operations.type = 'delegate_vesting_shares'
+### Operations.type = 'delete_comment'
+### Operations.type = 'escrow_approve'
+### Operations.type = 'escrow_dispute'
+### Operations.type = 'escrow_release'
+### Operations.type = 'escrow_transfer'
+### Operations.type = 'feed_publish'
+### Operations.type = 'fill_convert_request'
+### Operations.type = 'fill_order'
+### Operations.type = 'fill_transfer_from_savings'
+### Operations.type = 'fill_vesting_withdraw'
+### Operations.type = 'interest'
+### Operations.type = 'limit_order_cancel'
+### Operations.type = 'limit_order_create'
+### Operations.type = 'limit_order_create2'
+### Operations.type = 'liquidity_reward'
+### Operations.type = 'pow'
+### Operations.type = 'pow2'
+### Operations.type = 'producer_reward'
+### Operations.type = 'recover_account'
+### Operations.type = 'request_account_recovery'
+### Operations.type = 'return_vesting_delegation'
+### Operations.type = 'set_withdraw_vesting_route'
+### Operations.type = 'shutdown_witness'
+### Operations.type = 'transfer'
+### Operations.type = 'transfer_from_savings'
+### Operations.type = 'transfer_to_savings'
+### Operations.type = 'transfer_to_vesting'
+### Operations.type = 'vote'
+### Operations.type = 'withdraw_vesting'
+### Operations.type = 'witness_update'
+
 ## Posts
 
 `db.getCollection('Posts').find({})`
