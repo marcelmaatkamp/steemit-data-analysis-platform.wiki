@@ -578,8 +578,43 @@ https://steemdata.com
 ### Operations.type = 'transfer_to_savings'
 ### Operations.type = 'transfer_to_vesting'
 ### Operations.type = 'vote'
+#### Query
+```
+db.getCollection('Operations').find({type: "vote", _id: "6752671b1a3459f1c220400bc7f219179ef7db75"})
+```
+#### Mongoose
+```
+{
+  "_id": {
+    "type": "String"
+  },
+  "voter": {
+    "type": "String"
+  },
+  "author": {
+    "type": "String"
+  },
+  "permlink": {
+    "type": "String"
+  },
+  "weight": {
+    "type": "Number"
+  },
+  "type": {
+    "type": "String"
+  },
+  "timestamp": {
+    "type": "Date"
+  },
+  "block_num": {
+    "type": "Number"
+  },
+  "trx_id": {
+    "type": "String"
+  }
+}
+```
 #### Example
-`db.getCollection('Operations').find({type: "vote", _id: "6752671b1a3459f1c220400bc7f219179ef7db75"})`
 ```
 {
     "_id" : "6752671b1a3459f1c220400bc7f219179ef7db75",
