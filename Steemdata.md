@@ -19,6 +19,8 @@ https://steemdata.com
 ## nodejs
 
  * https://jsonschema.net
+ * https://www.npmjs.com/package/json-schema-to-mongoose
+ * https://github.com/nijikokun/generate-schema
 
 # Data
 
