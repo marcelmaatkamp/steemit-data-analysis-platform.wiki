@@ -567,6 +567,20 @@ https://steemdata.com
 ### Operations.type = 'transfer_to_savings'
 ### Operations.type = 'transfer_to_vesting'
 ### Operations.type = 'vote'
+#### Example
+```
+{
+    "_id" : "6752671b1a3459f1c220400bc7f219179ef7db75",
+    "voter" : "steemit78",
+    "author" : "steemit",
+    "permlink" : "firstpost",
+    "weight" : 10000,
+    "type" : "vote",
+    "timestamp" : ISODate("2016-03-30T20:13:00.000Z"),
+    "block_num" : 176493,
+    "trx_id" : "766e4e99679833f6a0e2020973ef5ca3048cfa70"
+}
+```
 ### Operations.type = 'withdraw_vesting'
 ### Operations.type = 'witness_update'
 
