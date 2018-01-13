@@ -568,8 +568,8 @@ https://steemdata.com
 ### Operations.type = 'transfer_to_vesting'
 ### Operations.type = 'vote'
 #### Example
-```
 `db.getCollection('Operations').find({type: "vote", _id: "6752671b1a3459f1c220400bc7f219179ef7db75"})`
+```
 {
     "_id" : "6752671b1a3459f1c220400bc7f219179ef7db75",
     "voter" : "steemit78",
