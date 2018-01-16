@@ -15,3 +15,7 @@ public interface MovieRepository extends Neo4jRepository<Movie, Long> {
 
 }
 ```
+
+and conversion from json to neo4j via rest:
+
+https://stackoverflow.com/questions/40979121/json-to-relationshipentity-via-spring-boot
