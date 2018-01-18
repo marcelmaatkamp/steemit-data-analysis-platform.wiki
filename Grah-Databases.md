@@ -13,6 +13,12 @@ https://elements.heroku.com/addons/graphenedb
 
 ## SparklingGraph
 
+DataStax Enterprise Graph
+AllegroGraph 5.0
+JanusGraph
+Stardog
+
+
 ## Neo4j
  * https://neo4j.com/docs/developer-manual/current/
  * https://neo4j.com/docs/ogm-manual/current/tutorial/
