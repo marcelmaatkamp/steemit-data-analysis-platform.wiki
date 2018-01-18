@@ -10,6 +10,9 @@
 
 ## GrapheneDB
 https://elements.heroku.com/addons/graphenedb
+
+## SparklingGraph
+
 ## Neo4j
  * https://neo4j.com/docs/developer-manual/current/
  * https://neo4j.com/docs/ogm-manual/current/tutorial/
