@@ -9,3 +9,8 @@ https://github.com/anvaka/VivaGraphJS
 https://github.com/anvaka/ngraph
 https://github.com/almende/vis
 https://github.com/johnymontana/neovis.js
+
+
+Use the Gephi plugin to visualize your graph and then save that visualization to an image.
+Export your graph to GraphML and then import it into a visualization tool, like Gephi, Cytoscape, etc. and then export an image generated from there.
+
