@@ -8,8 +8,9 @@
 
 # Implementations
 ## Neo4j
- * http://neo4j.com/docs/developer-manual/current/
+ * https://neo4j.com/docs/developer-manual/current/
  * https://neo4j.com/docs/ogm-manual/current/tutorial/
+ * https://neo4j.com/docs/rest-docs/current/
 
 ```
 public interface MovieRepository extends Neo4jRepository<Movie, Long> {
