@@ -25,6 +25,7 @@ https://elements.heroku.com/addons/graphenedb
  * https://neo4j.com/docs/rest-docs/current/
  * https://github.com/jexp/neo4j-shell-tools
  * https://neo4j.com/blog/neo4j-object-mapping-gorm-groovy-spring-boot
+ * http://guides.grails.org/neo4j-movies/guide/index.html
 
 
 ```
