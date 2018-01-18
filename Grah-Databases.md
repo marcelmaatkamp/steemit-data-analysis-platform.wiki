@@ -23,6 +23,8 @@ https://elements.heroku.com/addons/graphenedb
  * https://neo4j.com/docs/developer-manual/current/
  * https://neo4j.com/docs/ogm-manual/current/tutorial/
  * https://neo4j.com/docs/rest-docs/current/
+ * https://github.com/jexp/neo4j-shell-tools
+
 
 ```
 public interface MovieRepository extends Neo4jRepository<Movie, Long> {
