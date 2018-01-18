@@ -1,14 +1,11 @@
-# GRAPH DATABASES
-
-## Comparisons
+# Comparisons
  * https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models AND
  * http://www.renzoangles.net/files/gdm2012.pdf
 
-## Implementations
-### Neo4j
+# Implementations
+## Neo4j
  * http://neo4j.com/docs/developer-manual/current/
  * https://neo4j.com/docs/ogm-manual/current/tutorial/
-
 
 ```
 public interface MovieRepository extends Neo4jRepository<Movie, Long> {
