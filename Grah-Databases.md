@@ -2,6 +2,10 @@
  * https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models AND
  * http://www.renzoangles.net/files/gdm2012.pdf
 
+# Links
+ * https://alternativeto.net/software/gephi/
+
+
 # Implementations
 ## Neo4j
  * http://neo4j.com/docs/developer-manual/current/
