@@ -61,5 +61,10 @@ https://stackoverflow.com/questions/40979121/json-to-relationshipentity-via-spri
  * https://dev-blog.apollodata.com/graphql-vs-falcor-4f1e9cbf7504
  * https://www.apollographql.com/
  * http://www.adonisjs.com/
+ * http://titan.thinkaurelius.com/
+ * http://janusgraph.org
+ * https://stackoverflow.com/questions/45347593/what-is-difference-between-titan-and-neo4j-graph-databse
+ * https://www.predictiveanalyticstoday.com/top-graph-databases/
+
 
 
