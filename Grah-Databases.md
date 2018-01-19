@@ -27,6 +27,7 @@ https://elements.heroku.com/addons/graphenedb
  * https://neo4j.com/blog/neo4j-object-mapping-gorm-groovy-spring-boot
  * http://guides.grails.org/neo4j-movies/guide/index.html
  * https://github.com/neo4j-examples/neo4j-movies-groovy-gorm-spring-boot
+https://github.com/brikteknologier/seraph
 
 
 
