@@ -60,4 +60,6 @@ https://stackoverflow.com/questions/40979121/json-to-relationshipentity-via-spri
  * http://graphql.org/
  * https://dev-blog.apollodata.com/graphql-vs-falcor-4f1e9cbf7504
  * https://www.apollographql.com/
+ * http://www.adonisjs.com/
+
 
