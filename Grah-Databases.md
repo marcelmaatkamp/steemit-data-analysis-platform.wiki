@@ -10,6 +10,7 @@
 
 ## ArrangoDB
  * https://www.arangodb.com/2017/12/spring-coming-arangodb-meets-spring-data/
+ * https://github.com/arangodb/arangojs/tree/v6.0.0
 
 
 ## GrapheneDB
