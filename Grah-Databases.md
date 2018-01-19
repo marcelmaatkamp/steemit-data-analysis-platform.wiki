@@ -58,3 +58,4 @@ https://stackoverflow.com/questions/40979121/json-to-relationshipentity-via-spri
 # Other
  * https://netflix.github.io/falcor
  * http://graphql.org/
+ * https://dev-blog.apollodata.com/graphql-vs-falcor-4f1e9cbf7504
