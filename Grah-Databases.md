@@ -5,13 +5,11 @@
 # Links
  * https://alternativeto.net/software/gephi/
 
-
 # Implementations
 
 ## ArrangoDB
  * https://www.arangodb.com/2017/12/spring-coming-arangodb-meets-spring-data/
  * https://github.com/arangodb/arangojs/tree/v6.0.0
-
 
 ## GrapheneDB
 https://elements.heroku.com/addons/graphenedb
@@ -56,3 +54,7 @@ public interface MovieRepository extends Neo4jRepository<Movie, Long> {
 and conversion from json to neo4j via rest:
 
 https://stackoverflow.com/questions/40979121/json-to-relationshipentity-via-spring-boot
+
+# Other
+ * https://netflix.github.io/falcor
+ * http://graphql.org/
