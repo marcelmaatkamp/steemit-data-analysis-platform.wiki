@@ -1,6 +1,7 @@
 # Comparisons
  * https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models AND
  * http://www.renzoangles.net/files/gdm2012.pdf
+ * https://www.predictiveanalyticstoday.com/top-graph-databases/
 
 # Links
  * https://alternativeto.net/software/gephi/
