@@ -32,6 +32,9 @@ https://elements.heroku.com/addons/graphenedb
  * https://github.com/neo4j-examples/neo4j-movies-groovy-gorm-spring-boot
 https://github.com/brikteknologier/seraph
 https://github.com/graphaware/neo4j-framework/tree/master/tests#graphunit
+https://github.com/neo4j-contrib/neo4j-mazerunner
+https://github.com/neo4j-contrib/neo4j-graph-algorithms
+https://github.com/neo4j-contrib/neo4j-spark-connector
 
 ```
 public interface MovieRepository extends Neo4jRepository<Movie, Long> {
