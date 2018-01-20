@@ -12,6 +12,7 @@ other
  * https://dev-blog.apollodata.com/graphql-vs-falcor-4f1e9cbf7504
  * http://www.liquigraph.org/latest/index.html
  * http://redisgraph.io
+ * https://stackoverflow.com/questions/45347593/what-is-difference-between-titan-and-neo4j-graph-databse
  * 
 
 
